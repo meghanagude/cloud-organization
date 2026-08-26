@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+}
+
+
+nav {
+    background: #1f2937;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+}
+
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+
+main {
+    width: 85%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+
+.hero {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+
+.hero p {
+    color: #666;
+}
+
+
+.stats {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.card {
+    background: white;
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 2px 8px rgba(0,0,0,0.08);
+}
+
+
+.card h3 {
+    color: #555;
+}
+
+
+.number {
+    font-size: 32px;
+    font-weight: bold;
+
+    margin-top: 15px;
+}
+
+
+.actions {
+    margin-top: 30px;
+}
+
+
+.button,
+button {
+    display: inline-block;
+
+    background: #2563eb;
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    cursor: pointer;
+}
+
+
+.secondary {
+    background: #374151;
+}
+
+
+.search-container {
+    margin: 25px 0;
+}
+
+
+.search-container input {
+    padding: 12px;
+
+    width: 300px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+}
+
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+}
+
+
+th,
+td {
+    padding: 14px;
+
+    border-bottom:
+        1px solid #ddd;
+
+    text-align: left;
+}
+
+
+th {
+    background: #1f2937;
+    color: white;
+}
+
+
+.edit {
+    color: #2563eb;
+    margin-right: 10px;
+}
+
+
+.delete {
+    color: #dc2626;
+}
+
+
+.form-container {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    max-width: 600px;
+}
+
+
+form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+form input,
+form select {
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    margin-bottom: 10px;
+}
+
+
+footer {
+    text-align: center;
+
+    padding: 30px;
+
+    color: #666;
+}
+
+
+@media (max-width: 700px) {
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .table-container {
+        overflow-x: auto;
+    }
+
+}

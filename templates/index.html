@@ -1,25 +1,73 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Cloud Organization</title>
-</head>
+{% extends "base.html" %}
 
-<body>
+{% block content %}
 
-    <h1>Cloud-Based Organization Management System</h1>
+<section class="hero">
+
+    <h1>Organization Dashboard</h1>
 
     <p>
-        Welcome to our cloud-based organization management system.
+        Manage your organization's employees
+        from a cloud-based platform.
     </p>
 
-    <h2>Cloud Deployment</h2>
+</section>
 
-    <p>
-        This application is developed using Python Flask
-        and deployed on Render Cloud.
-    </p>
 
-    <a href="/about">About Project</a>
+<section class="stats">
 
-</body>
-</html>
+    <div class="card">
+
+        <h3>Total Employees</h3>
+
+        <p class="number">
+            {{ total_employees }}
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>Departments</h3>
+
+        <p class="number">
+            {{ departments }}
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>Average Salary</h3>
+
+        <p class="number">
+            ₹{{ "%.2f"|format(average_salary) }}
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="actions">
+
+    <a href="{{ url_for('add_employee') }}"
+       class="button">
+
+        + Add Employee
+
+    </a>
+
+
+    <a href="{{ url_for('employees') }}"
+       class="button secondary">
+
+        View Employees
+
+    </a>
+
+</section>
+
+{% endblock %}
